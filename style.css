@@ -1,0 +1,60 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f9f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.app {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  width: 400px;
+  text-align: center;
+}
+
+button {
+  background-color: #58cc02;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 12px;
+  padding: 10px 15px;
+  margin: 5px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+  background-color: #46a302;
+}
+
+.hidden {
+  display: none;
+}
+
+input {
+  display: block;
+  margin: 8px auto;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  width: 90%;
+}
+.question-box {
+  border: 2px solid #58cc02;   /* Duolingo green */
+  border-radius: 10px;
+  padding: 12px;
+  margin: 12px 0;
+  background-color: #f9fff4;   /* light background */
+  text-align: left;
+}
+
+.question-box p {
+  margin-bottom: 8px;
+  font-weight: bold;
+}

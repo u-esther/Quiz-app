@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Quiz App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <h1>Quiz App</h1>
+    <div id="menu">
+      <button onclick="showQuiz()">Play Quiz</button>
+      <button onclick="showCreate()">Create Quiz</button>
+    </div>
+
+    <div id="quiz-section" class="hidden">
+      <h2>Static Quiz</h2>
+      <div id="quiz-container"></div>
+      <button id="submit-btn">Submit Answers</button>
+      <p id="score"></p>
+    </div>
+
+    <div id="create-section" class="hidden">
+      <h2>Create Your Quiz</h2>
+      <form id="create-form">
+        <input type="text" id="question" placeholder="Enter question" required>
+        <input type="text" id="option1" placeholder="Option 1" required>
+        <input type="text" id="option2" placeholder="Option 2" required>
+        <input type="text" id="option3" placeholder="Option 3" required>
+        <input type="text" id="option4" placeholder="Option 4" required>
+        <input type="number" id="correct" placeholder="Correct option (1-4)" required>
+        <button type="submit">Add Question</button>
+      </form>
+      <div id="created-quiz"></div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
